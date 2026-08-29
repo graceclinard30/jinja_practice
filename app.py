@@ -3,9 +3,15 @@ import jinja2
 
 app = Flask('__name__')
 
-@app.route("/")
+@app.route("/", methods=["GET","POST"])
 def home():
+    customer_name = request.form.get("customer_name")
+    customer_email = request.form.get("customer_email")
+
+    print("customer_name")
+
     return render_template("index.html")
+
 
 if __name__ == "__main__":
     app.run(debug=True)

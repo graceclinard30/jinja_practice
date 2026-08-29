@@ -1,11 +1,23 @@
 {% extends "base.html"%}
 {% block header %}Custom Art Requests{%endblock%}
 {% block main %} 
-<div>
+<div class="artist_intro">
     <p>
         Hi, my name is Hannah. I am the artist and I love to make custom pieces for 
         anyone who might like one. I want to create what you want created, so use this template to fill out 
         which will give me a better idea on how to best curate your custom work!
     </p>
+    <nav>
+        navigation
+    </nav>
+</div>
+<div class="name_and_email">
+    <form method="POST">
+        <h5>Name</h5>
+        <input type="text" name="customer_name">
+        <h5>Email</h5>
+        <input type="email" name="customer_email">
+        <button type="Submit">Submit Name and Email</button>
+    </form>
 </div>
 {%endblock%}

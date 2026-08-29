@@ -5,3 +5,20 @@ body {
 footer {
     padding-bottom: 2.5rem;
 }
+.artist_intro {
+    padding-left: 30px;
+    padding-top: 20px;
+    width: 510px;
+}
+
+footer {
+    padding-left: 30px;
+    ;
+}
+header {
+    padding-left: 30px;
+    text-shadow: 10px;
+}
+.name_and_email {
+    padding-left: 30px;
+}
