@@ -8,9 +8,13 @@ def home():
     customer_name = request.form.get("customer_name")
     customer_email = request.form.get("customer_email")
 
-    print("customer_name")
+    print(customer_name)
+    print(customer_email)
 
-    return render_template("index.html")
+    return render_template(
+        "index.html",
+        customer_name=customer_name,
+        customer_email=customer_email)
 
 
 if __name__ == "__main__":
