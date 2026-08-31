@@ -17,4 +17,9 @@
         <button type="Submit">Submit Name and Email</button>
     </form>
 </div>
+{% if customer_name and customer_email %}
+    <p>
+        Hello {{customer_name}}, thank you for providing your contact information. I will need a few more details from you to begin work on your custom!
+    </p>
+{% endif %}
 {%endblock%}

@@ -1,24 +1,23 @@
-body {
-    background-color: rgb(249, 242, 214);
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-}
-footer {
-    padding-bottom: 2.5rem;
-}
-.artist_intro {
-    padding-left: 30px;
-    padding-top: 20px;
-    width: 510px;
-}
-
-footer {
-    padding-left: 30px;
-    ;
-}
+/* Base Formatting */
 header {
     padding-left: 30px;
     text-shadow: 10px;
 }
-.name_and_email {
-    padding-left: 30px;
+main {
+    flex: 1;
 }
+body {
+    padding-top: 20px;
+    padding-left: 30px;
+    background-color: rgb(249, 242, 214);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+footer {
+    margin-top:auto;
+}
+
+/* index.html formatting */
+.artist_intro {
+    width: 500px;
+}
+
