@@ -1,25 +1,34 @@
 {% extends "base.html"%}
 {% block header %}Custom Art Requests{%endblock%}
 {% block main %} 
-<div class="artist_intro">
-    <p>
-        Hi, my name is Hannah. I am the artist and I love to make custom pieces for 
-        anyone who might like one. I want to create what you want created, so use this template to fill out 
-        which will give me a better idea on how to best curate your custom work!
-    </p>
+<!-- Left Side -->
+<div class="left_side">
+
+    <div class="artist_intro">
+        <p>
+            Hi, my name is Hannah. I am the artist and I love to make custom pieces for 
+            anyone who might like one. I want to create what you want created, so use this template to fill out 
+            which will give me a better idea on how to best curate your custom work!
+        </p>
+    </div>
+
+    <div class="name_and_email">
+        <form class="contact_form" method="POST">
+            <h5>Name</h5>
+            <input type="text" name="customer_name">
+            <h5>Email</h5>
+            <input type="email" name="customer_email">
+            <button class="submit_button_name_email" type="Submit">Submit Name and Email</button>
+        </form>
+        {% if customer_name and customer_email %}
+        <p>
+            Hello {{customer_name}}, thank you for providing your contact information. I will need a few more details from you to begin work on your custom!
+        </p>
+        {% endif %}
+        {%endblock%}
 </div>
-<div class="name_and_email">
-    <form method="POST">
-        <h5>Name</h5>
-        <input type="text" name="customer_name">
-        <h5>Email</h5>
-        <input type="email" name="customer_email">
-        <button type="Submit">Submit Name and Email</button>
-    </form>
 </div>
-{% if customer_name and customer_email %}
-    <p>
-        Hello {{customer_name}}, thank you for providing your contact information. I will need a few more details from you to begin work on your custom!
-    </p>
-{% endif %}
-{%endblock%}
+<!-- Right Side -->
+<div class ="photo_gallery">
+   <img src="{{url_for('static', filename='Custom_kitty_dish.png') }}" alt="Custom Cat Ring Dish" width="400">
+</div>
