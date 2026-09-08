@@ -46,9 +46,14 @@ footer {
 }
 .submit_button_name_email {
     background-color: chartreuse;
+    margin-top:10px;
+    width: 190px;
 }
 .contact_form {
     display: flexbox;
     flex-direction: column;
-    border: 2px solid black;
+    gap: 10px;
+    /* border: 2px solid black; */
+    margin-right: 1100px;
+    padding: 10px;
 }
