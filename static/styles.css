@@ -24,6 +24,11 @@ footer {
 }
 
 /* index.html formatting */
+.page_content {
+    display: flex ;
+    justify-content: space-between;
+    align-items: flex-start;
+}
 .left_side {
     display: flex;
     flex-direction: column;
@@ -33,8 +38,9 @@ footer {
     padding-top: 20px;
     padding-left: 30px;
 }
-.photo_gallery {
-    padding-left: 30px;
+.right_side {
+    padding-right: 30px;
+    border: 3px solid black;
 }
 .artist_intro {
     /* border: 2px solid black;
