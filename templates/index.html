@@ -15,9 +15,9 @@
 
         <div class="name_and_email">
             <form class="contact_form" method="POST">
-                <h5>Name</h5>
+                <label>Name</label>
                 <input type="text" name="customer_name">
-                <h5>Email</h5>
+                <label>Email</label>
                 <input type="email" name="customer_email">
                 <button class="submit_button_name_email" type="Submit">Submit Name and Email</button>
             </form>
@@ -25,6 +25,12 @@
             <p>
                 Hello {{customer_name}}, thank you for providing your contact information. I will need a few more details from you to begin work on your custom!
             </p>
+            <form class="art_desc_form" method="POST">
+                <label>1. Describe your custom piece in the text box below in as much detail as possible</label>
+                <textarea id="custom_description" name="custom_description" class="large_textbox"></textarea>
+                <label>2. How much creative freedom do I have with this piece?</label>
+                <input type="range">
+            </form>
             {% endif %}
         </div>
     </div>
