@@ -29,7 +29,12 @@
                 <label>1. Describe your custom piece in the text box below in as much detail as possible</label>
                 <textarea id="custom_description" name="custom_description" class="large_textbox"></textarea>
                 <label>2. How much creative freedom do I have with this piece?</label>
-                <input type="range">
+                <input name="creative_freedom"type="range" min="0" max="10" step="1">
+                <button  type="Submit"> Submit</button>
+                {% if creative_freedom is not none and creative_freedom < 10 %}
+                    <label>2a. What are some of the specifics to your piece? Please describe the areas that have less flexibility with creative freedom.</label>
+                    <input name="creative_freedom_b" type="text">
+                {% endif %}
             </form>
             {% endif %}
         </div>
